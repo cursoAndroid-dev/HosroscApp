@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/horosFragment"
+        android:icon="@drawable/horoscope_symbol"
+        android:title="@string/horoscope" />
+    <item
+        android:id="@+id/luckFragment"
+        android:icon="@drawable/cards_fortune"
+        android:title="@string/lucky" />
+    <item
+        android:id="@+id/plamaestryFragment"
+        android:icon="@drawable/hand_destiny"
+        android:title="@string/palmistry" />
+</menu>
